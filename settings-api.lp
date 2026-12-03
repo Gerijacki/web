@@ -37,6 +37,19 @@ PageTitle = "Web Interface - API Settings"
                             </div>
                             <div class="col-lg-12">
                                 <div class="row mb-3">
+                                    <div class="col-sm-3">
+                                        <label for="community-theme">Community theme:</label>
+                                    </div>
+                                    <div class="col-sm-9">
+                                        <select id="community-theme" class="form-select">
+                                            <option value="">None</option>
+                                        </select>
+                                        <small class="form-text text-muted">Installed with <code>pihole theme install</code>. It is applied on top of the theme above, in this browser only.</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-12">
+                                <div class="row mb-3">
                                     <div class="col-sm-12">
                                         <div class="form-check">
                                             <input class="form-check-input" type="checkbox" id="webserver.interface.boxed" data-key="webserver.interface.boxed">

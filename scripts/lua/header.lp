@@ -142,6 +142,8 @@ end
 <? else ?>
     <link rel="stylesheet" href="<?=pihole.fileversion('style/themes/' ..theme.name.. '.css')?>">
 <? end ?>
+    <!-- Community theme, on top of the theme above (chosen in the browser) -->
+    <script src="<?=pihole.fileversion('scripts/js/community-theme.js')?>"></script>
 
     <noscript><link rel="stylesheet" href="<?=pihole.fileversion('vendor/js-warn/js-warn.css')?>"></noscript>
 

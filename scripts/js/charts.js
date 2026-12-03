@@ -9,7 +9,7 @@
 
 "use strict";
 
-globalThis.THEME_COLORS = [
+const DEFAULT_THEME_COLORS = [
   "#f56954",
   "#3c8dbc",
   "#00a65a",
@@ -27,6 +27,13 @@ globalThis.THEME_COLORS = [
   "#222222",
   "#d2d6de",
 ];
+
+// A theme can set its own palette with the CSS variables --chart-1 to --chart-16
+const rootStyle = getComputedStyle(document.documentElement);
+globalThis.THEME_COLORS = DEFAULT_THEME_COLORS.map((color, index) => {
+  const themed = rootStyle.getPropertyValue("--chart-" + (index + 1)).trim();
+  return themed === "" ? color : themed;
+});
 
 globalThis.htmlLegendPlugin = {
   id: "htmlLegend",
