@@ -180,8 +180,8 @@
                         </ul>
                     </li>
                     <!-- Tools -->
-                    <li class="nav-item<? if in_array(scriptname, {'messages', 'gravity', 'search', 'taillog', 'interfaces', 'network'}) then ?> menu-open<? end ?> menu-system">
-                        <a href="#" class="nav-link<? if in_array(scriptname, {'messages', 'gravity', 'search', 'taillog', 'interfaces', 'network'}) then ?> active<? end ?>">
+                    <li class="nav-item<? if in_array(scriptname, {'messages', 'gravity', 'search', 'taillog', 'interfaces', 'network', 'devices'}) then ?> menu-open<? end ?> menu-system">
+                        <a href="#" class="nav-link<? if in_array(scriptname, {'messages', 'gravity', 'search', 'taillog', 'interfaces', 'network', 'devices'}) then ?> active<? end ?>">
                             <i class="nav-icon fa fa-fw fa-tools"></i>
                             <p>Tools
                                 <span class="nav-badge"><span class="warning-count badge text-bg-warning d-none"></span></span>
@@ -247,6 +247,12 @@
                             <li class="nav-item">
                                 <a href="<?=webhome?>network" class="nav-link<? if scriptname == 'network' then ?> active<? end ?>">
                                     <i class="nav-icon fa fa-fw fa-network-wired"></i> <p>Network</p>
+                                </a>
+                            </li>
+                            <!-- Devices -->
+                            <li class="nav-item">
+                                <a href="<?=webhome?>devices" class="nav-link<? if scriptname == 'devices' then ?> active<? end ?>">
+                                    <i class="nav-icon fa fa-fw fa-chart-line"></i> <p>Devices</p>
                                 </a>
                             </li>
                         </ul>
